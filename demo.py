@@ -4,7 +4,7 @@
 # pip install numpy
 
 
-print('Hi')
+print('Hello')
 
 
 git remote add origin https://github.com
